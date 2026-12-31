@@ -2,7 +2,7 @@
 
 Required for written deliverables, interface copy and navigation, slide decks,
 and cold B2B outreach. Read the relevant sections before drafting and during
-review. These additions preserve every existing Tardis Type rule and its
+review. These additions preserve every existing Sintype rule and its
 microtypography, anti-slop, voice and verification references.
 
 ## Editing
