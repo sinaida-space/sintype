@@ -1,8 +1,8 @@
-![Tardis Type](tardis_type.png)
+![Sintype](sintype.png)
 
-# Tardis&nbsp;Type
+# Sintype
 
-A typography and prose-quality skill for Claude Code. Small file, bigger on the&nbsp;inside.
+A typography and prose-quality skill for Claude Code.
 
 ## Why this exists
 
@@ -24,7 +24,7 @@ and it makes text harder to read, not easier.
 
 <!-- typocheck: on -->
 
-Tardis&nbsp;Type is a house style, encoded as a Claude&nbsp;Code skill, that fixes both
+Sintype is a house style, encoded as a Claude&nbsp;Code skill, that fixes both
 layers on every piece of prose, in Russian and&nbsp;English.
 
 ## Who it's for
@@ -72,11 +72,11 @@ statements, and UI copy. It does not touch code, commands, URLs, or file paths.
 Copy this skill into your Claude&nbsp;Code skills directory:
 
 ```bash
-git clone https://github.com/sinaida-space/tardis_type.git
+git clone https://github.com/sinaida-space/sintype.git
 mkdir -p ~/.claude/skills/typography
-cp tardis_type/SKILL.md ~/.claude/skills/typography/SKILL.md
-cp -r tardis_type/scripts ~/.claude/skills/typography/scripts
-cp -r tardis_type/references ~/.claude/skills/typography/references
+cp sintype/SKILL.md ~/.claude/skills/typography/SKILL.md
+cp -r sintype/scripts ~/.claude/skills/typography/scripts
+cp -r sintype/references ~/.claude/skills/typography/references
 ```
 
 Claude&nbsp;Code picks it up automatically once it sits in `~/.claude/skills/typography/`.&nbsp;To check a file by hand:

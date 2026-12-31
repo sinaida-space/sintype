@@ -11,7 +11,7 @@ Three layers in strict order: **1) Prose quality / anti-slop** (fix the sentence
 
 Before written deliverables, interface copy, decks or B2B outreach, read
 [references/editorial-and-cognitive-methods.md](references/editorial-and-cognitive-methods.md), selecting the applicable sections.
-Existing Tardis Type rules remain in force.
+Existing Sintype rules remain in force.
 
 ## Gotchas (read first)
 - **Scope test:** does this string reach a human as rendered prose (web copy, UI text, email, deck, PDF, README, artist statement, chat reply)? Yes = apply. Everything a compiler, linter, shell, or developer reads (code, code comments, JSDoc, commit messages, branch names, config files, URLs, paths, slugs, JSON/YAML keys, fenced code blocks) = **hands off**.
